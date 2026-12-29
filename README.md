@@ -1,17 +1,22 @@
 # Hi there, I'm Andika Ega Hutama 👋
 
-**Software QA Engineer** specializing in **Exploratory Testing** & **Automated Quality Assurance**.
+**Software QA Engineer & Test Automation** — focused on shipping reliable systems through **E2E Automation**, **API Validation**, and **Deep Exploratory Testing**.
+
+I bridge the gap between QA and engineering: validating complex business logic, hunting edge cases early, and building maintainable automated test suites integrated into CI/CD pipelines.
 
 ---
 
 ### ⚡ Core Capabilities
-* **Exploratory & Manual Testing (70%):** Edge case discovery, business logic validation, negative scenarios, and ad-hoc testing.
-* **Test Automation (30%):** Scalable E2E UI testing with **Playwright** & **Cypress**, plus API contract validation using **Postman**.
-* **QA Documentation:** Comprehensive Test Cases, Feature Checklists, Traceability Matrices, and Bug Tracking.
+
+* **Test Automation (E2E & API):** Scalable UI automation with **Playwright** & **Cypress** (TypeScript/JavaScript, POM) and automated API contract validation using **Postman**.
+* **Exploratory & Business Logic Testing:** Edge-case discovery, negative scenarios, regression strategy, and end-to-end data integrity verification.
+* **Engineering-Minded QA:** Reading/debugging frontend & backend code, verifying database payloads, isolating root causes, and collaborating closely with devs to prevent regressions.
+* **QA Operations & Tooling:** Test plans, traceability matrices, bug reporting with clear reproduction steps, and CI/CD test execution via **GitHub Actions**.
 
 ---
 
 ### 🛠️ Tech & Tooling
+
 ![Playwright](https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=Playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -24,29 +29,22 @@
 ---
 
 ### 📦 Featured Automation Project
-* 🎭 **[saucedemo-test](https://github.com/andikaegahutama/saucedemo-test):** E2E UI automation framework using **Playwright + TypeScript + POM** integrated with GitHub Actions CI/CD.
+
+* 🎭 **[saucedemo-test](https://github.com/andikaegahutama/saucedemo-test)** — E2E UI automation framework built with **Playwright + TypeScript + Page Object Model (POM)**, integrated with **GitHub Actions CI/CD**.
 
 ---
 
-### 💼 Systems & Domains Tested
+### 💼 Production Systems & Domains Tested
 
-* 💬 **CRM & Logistics Integrations**
-  * *Focus:* Transaction reporting, message logs, and E2E payload validation across Warehouse (WMS) & 3PL APIs.
-
-* 🤝 **Affiliate Marketing Platform**
-  * *Focus:* Referral tracking attribution, commission calculations, and payout logic accuracy.
-
-* 🛒 **E-Commerce Ecosystem**
-  * *Focus:* Checkout regression, product catalog navigation, cart rules, and payment gateway APIs.
-
-* 🏢 **Enterprise HRIS & Task Operations**
-  * *Focus:* Approval workflows (claims/requests), role-based permissions, and task management boards.
-
-* 📄 **Career & Recruitment Portal**
-  * *Focus:* Candidate data collection, form validation security, and responsive UI/UX testing.
+* **CRM & Logistics Integrations:** Transaction reporting, message logs, and E2E payload validation across Warehouse Management Systems (WMS) & 3PL APIs.
+* **Affiliate Marketing Platform:** Referral attribution tracking, commission calculation rules, and payout logic accuracy.
+* **E-Commerce Ecosystem:** Checkout regression, catalog navigation, cart/voucher rules, and payment gateway API integrations.
+* **Enterprise HRIS & Task Operations:** Multi-level approval workflows (claims/requests), role-based access control (RBAC), and task management boards.
+* **Career & Recruitment Portal:** Candidate data pipelines, form validation & security checks, and responsive UI/UX testing.
 
 ---
 
 ### 🌐 Connect
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andikaegahutama)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andikaegahutama)
